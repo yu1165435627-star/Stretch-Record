@@ -1,0 +1,21 @@
+{
+  "envId": "your-cloudbase-env-id",
+  "functionRoot": ".",
+  "functions": [
+    {
+      "name": "insertMeasurement",
+      "timeout": 15,
+      "runtime": "Nodejs18.15",
+      "handler": "index.main",
+      "installDependency": true,
+      "envVariables": {
+        "PG_HOST": "your-internal-pg-host",
+        "PG_PORT": "5432",
+        "PG_USER": "your-db-user",
+        "PG_PASSWORD": "your-db-password",
+        "PG_DATABASE": "postgres",
+        "PG_TABLE": "measurements"
+      }
+    }
+  ]
+}
